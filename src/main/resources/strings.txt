@@ -1,0 +1,63 @@
+'
+"
+`
+;
+<
+>
+(
+)
+{
+}
+|
+\
+/
+%00
+%0a
+%0d
+%0a%0d
+%25
+%27
+%22
+..
+../
+..\
+{{7*7}}
+${7*7}
+<%= 7*7 %>
+#{7*7}
+*
+&
+@
+!
+~
+^
+%
+$
+#
+\r\n
+\n
+\r
+\0
+null
+undefined
+NaN
+true
+false
+[]
+{}
+0
+-1
+99999999
+-99999999
+1e100
+<script>alert(1)</script>
+"><img src=x onerror=alert(1)>
+' OR '1'='1
+" OR "1"="1
+1 OR 1=1
+; ls
+| ls
+`ls`
+$(ls)
+%s%s%s%s%s
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBC
