@@ -13,7 +13,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("net.portswigger.burp.extensions:montoya-api:2025.10")
+    compileOnly("net.portswigger.burp.extensions:montoya-api:2026.2")
     implementation("com.fasterxml.jackson.core:jackson-databind:2.18.3")
 }
 
